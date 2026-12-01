@@ -6,12 +6,12 @@ export const site = {
     "I build practical software. I started with HTML and CSS, moved through React and TypeScript, and ended up comfortable on both sides of an API.",
   statement:
     "Telecommunications Engineering taught me how networks behave. Software taught me how to build something that uses them.",
-  location: "Lagos, Nigeria",
+  location: "Abuja, Nigeria",
   email: "danielgebga11@gmail.com",
   links: [
     { label: "GitHub", href: "https://github.com/Gbengz123" },
     { label: "LinkedIn", href: "#" },
-    { label: "CV", href: "#" },
+    { label: "CV", href: "/Daniel_Olugbenga_CV.pdf", download: true },
   ],
   cta: "Get in touch",
 } as const;

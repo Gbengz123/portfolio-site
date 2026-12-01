@@ -24,7 +24,14 @@ export function Hero() {
                 {site.cta}
               </a>
               {site.links.map((l) => (
-                <a key={l.label} className="link" href={l.href}>
+                <a
+                  key={l.label}
+                  className="link"
+                  href={l.href}
+                  {...("download" in l && l.download
+                    ? { download: "Daniel_Olugbenga_CV.pdf" }
+                    : {})}
+                >
                   {l.label}
                 </a>
               ))}

@@ -10,8 +10,8 @@ export function Record() {
       <div className="record">
         <div className="record__main">
           <h3 className="record__degree">Telecommunications Engineering</h3>
-          <p className="record__place">[University name - to confirm]</p>
-          <p className="record__when mono">[Graduation year - to confirm]</p>
+          <p className="record__place">Federal University of Technology, Minna</p>
+          <p className="record__when mono">12/2019 – 10/2025</p>
         </div>
         <div className="record__body">
           <p>
@@ -19,10 +19,6 @@ export function Record() {
             of complex systems. It is why a network diagram reads to me like a
             data model, and why I ended up building monitoring software rather
             than avoiding the domain.
-          </p>
-          <p className="record__note">
-            Bracketed details are placeholders. Add the university, degree title
-            and dates before publishing.
           </p>
         </div>
       </div>

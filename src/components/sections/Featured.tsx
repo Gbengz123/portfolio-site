@@ -34,6 +34,16 @@ export function Featured() {
                   label={p.name}
                   ratio="16 / 10"
                 />
+                {p.image2 && (
+                  <div className="feature__mediaSecond">
+                    <ProjectShot
+                      src={p.image2}
+                      alt={`${p.name} screenshot 2`}
+                      label={p.name}
+                      ratio="16 / 10"
+                    />
+                  </div>
+                )}
               </div>
 
               <div className="feature__main">

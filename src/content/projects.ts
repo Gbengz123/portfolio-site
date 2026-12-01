@@ -126,6 +126,7 @@ export const projects: Project[] = [
     feature:
       "A complete application connecting a reader experience, administrative interface, REST API, and shared database through a unified architecture.",
     image: "/projects/blog.png",
+    image2: "/projects/blog_2.png",
     repo: GH,
     live: "https://personal-blog-user-frontend.vercel.app/",
   },

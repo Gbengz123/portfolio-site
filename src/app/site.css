@@ -1132,6 +1132,18 @@ code,
 
 .feature__media {
   position: relative;
+  display: grid;
+  gap: 1rem;
+}
+
+.feature__mediaSecond {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .feature__mediaSecond {
+    display: block;
+  }
 }
 
 .feature__main {

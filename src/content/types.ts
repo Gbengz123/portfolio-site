@@ -19,6 +19,7 @@ export type Project = {
   learned: string;
   feature?: string;
   image?: string;
+  image2?: string;
   repo?: string;
   live?: string;
   liveNote?: string;

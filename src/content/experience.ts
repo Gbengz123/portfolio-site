@@ -13,8 +13,8 @@ export const experience: Experience[] = [
     org: "Verse Telecommunications",
     unit: "Network Operations Center",
     kind: "Internship",
-    place: "Lagos, Nigeria",
-    period: "Period: to confirm",
+    place: "Abuja, Nigeria",
+    period: "May 2025 – Present",
     points: [
       "Monitored GPON network infrastructure from the NOC.",
       "Worked with Huawei iManager U2000 for element and network management.",
@@ -30,7 +30,7 @@ export const experience: Experience[] = [
     unit: "Innovation Department, NOC, software development",
     kind: "NigComSat internship",
     place: "Abuja, Nigeria",
-    period: "Period: to confirm",
+    period: "06/2024 – 11/2024",
     points: [
       "Contributed to a Staff Management System during the internship.",
       "Exposure to the Innovation Department and its software work.",
