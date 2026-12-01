@@ -9,6 +9,9 @@ export function Contact() {
         <a className="colophon__mail" href={`mailto:${site.email}`}>
           {site.email}
         </a>
+        <a className="colophon__mail" href={site.phoneHref}>
+          {site.phone}
+        </a>
         <div className="colophon__links">
           <a className="link" href="https://github.com/Gbengz123">
             GitHub

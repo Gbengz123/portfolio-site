@@ -8,6 +8,8 @@ export const site = {
     "Telecommunications Engineering taught me how networks behave. Software taught me how to build something that uses them.",
   location: "Abuja, Nigeria",
   email: "danielgebga11@gmail.com",
+  phone: "+234 812 031 3446",
+  phoneHref: "tel:+2348120313446",
   links: [
     { label: "GitHub", href: "https://github.com/Gbengz123" },
     { label: "LinkedIn", href: "#" },
