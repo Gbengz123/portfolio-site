@@ -8,12 +8,12 @@ export const projects: Project[] = [
     stage: 1,
     name: "Admin Dashboard",
     short: "HTML / CSS",
-    summary: "My first step from a blank page to a structured interface.",
+    summary:
+      "My first attempt at turning a blank page into a structured interface.",
     stack: ["HTML", "CSS"],
     detail:
-      "An early administrative dashboard focused on page structure and layout. The original interface was basic and not fully responsive; its value was in learning to build a layout from scratch.",
-    learned:
-      "Flexbox, Grid, positioning, and arranging interface elements gave me the foundation for every interface that followed.",
+      "An early administrative dashboard built from scratch, focusing on page structure, layout, and arranging interface elements. The initial design was basic and had limited responsiveness.",
+    learned: "Flexbox, Grid, positioning, and page layout.",
     image: "/projects/admin-dashboard.png",
     repo: GH,
   },
@@ -22,12 +22,11 @@ export const projects: Project[] = [
     stage: 1,
     name: "Calculator Application",
     short: "JavaScript",
-    summary: "Making an interface respond with logic, not just styles.",
+    summary: "Making interfaces respond to logic, not just user input.",
     stack: ["HTML", "CSS", "JavaScript"],
     detail:
-      "A practical introduction to programming through a calculator, connecting button interactions to application logic.",
-    learned:
-      "Variables, functions, conditional logic, and event handling turned static elements into an interactive application.",
+      "A calculator application that connected user interactions to JavaScript logic, introducing programming concepts through a practical interface.",
+    learned: "Variables, functions, conditionals, and event handling.",
     image: "/projects/calculator.png",
     repo: GH,
   },
@@ -35,13 +34,12 @@ export const projects: Project[] = [
     id: 2,
     stage: 1,
     name: "Etch-a-Sketch",
-    short: "DOM manipulation",
-    summary: "Turning user interactions into something visual.",
+    short: "DOM Manipulation",
+    summary: "Turning user interactions into dynamic visual experiences.",
     stack: ["HTML", "CSS", "JavaScript"],
     detail:
-      "An interactive drawing project that explored how JavaScript creates and updates HTML elements in response to user actions.",
-    learned:
-      "DOM manipulation, dynamic elements, and event listeners built my understanding of interactive interfaces.",
+      "An interactive drawing application that used JavaScript to create and update page elements in response to user actions.",
+    learned: "DOM manipulation, dynamic elements, and event listeners.",
     image: "/projects/etch-a-sketch.png",
     repo: GH,
   },
@@ -50,12 +48,11 @@ export const projects: Project[] = [
     stage: 1,
     name: "Weather Application",
     short: "APIs / Webpack",
-    summary: "The first time my application reached beyond itself.",
+    summary: "Taking my applications beyond static, locally defined content.",
     stack: ["HTML", "CSS", "JavaScript", "Webpack"],
     detail:
-      "A weather application that moved beyond static interfaces to fetch and render external data using the Fetch API.",
-    learned:
-      "HTTP requests, asynchronous JavaScript, API responses, and Webpack introduced me to real-world data and application bundling.",
+      "A weather application that retrieves and displays external data through the Fetch API, introducing asynchronous operations and a more modular development workflow.",
+    learned: "Fetch API, asynchronous JavaScript, and Webpack.",
     image: "/projects/weather.png",
     repo: GH,
   },
@@ -64,49 +61,53 @@ export const projects: Project[] = [
     stage: 2,
     name: "CV Application",
     short: "React / Tailwind",
-    summary: "A new mental model: state drives the interface.",
+    summary: "A new mental model: letting state drive the interface.",
     stack: ["React", "Tailwind CSS"],
     detail:
-      "My introduction to component-based development. Rather than updating the DOM directly, I learned to describe a UI with components, props, and state.",
-    learned:
-      "React hooks, reusable components, and declarative rendering changed how I organized frontend code.",
+      "My introduction to component-based development, replacing direct DOM updates with reusable components and declarative rendering driven by props and state.",
+    learned: "React components, props, state, and hooks.",
     image: "/projects/cv-application.png",
     repo: GH,
+    live: "https://cv-app-blond-chi.vercel.app",
   },
   {
     id: 5,
     stage: 2,
     name: "Basic E-commerce Application",
     short: "State / Routing",
-    summary: "Learning how a larger React application fits together.",
+    summary:
+      "Understanding how multiple parts of a React application work together.",
     stack: ["React", "Tailwind CSS", "React Router"],
     detail:
-      "An e-commerce learning project using product data from a mock API, client-side rendering, and React Router for navigation.",
-    learned:
-      "useEffect for side effects and fetching, useContext for shared state, and useReducer for more complex state strengthened my application architecture.",
+      "An e-commerce application that retrieves product data from a mock API and uses React Router for navigation and shared state for application-wide interactions.",
+    learned: "API fetching, React Router, Context API, and useReducer.",
     image: "/projects/ecommerce.png",
     repo: GH,
+    live: "https://basic-ecommerce-site-woad.vercel.app",
   },
   {
     id: 6,
     stage: 2,
     name: "Dropbox Landing Page Clone",
     short: "TypeScript",
-    summary: "Writing interfaces with a little more certainty.",
+    summary:
+      "Bringing stronger structure and intentional motion to frontend development.",
     stack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "GSAP"],
     detail:
-      "A landing-page recreation that introduced TypeScript into my React workflow, with a focus on type-safe frontend development and intentional motion.",
-    learned:
-      "Typed props, interfaces, and type definitions helped make my components more predictable and maintainable.",
+      "A recreation of the Dropbox landing page, combining TypeScript with React to build a structured interface and using Framer Motion and GSAP for transitions and animated interactions.",
+    learned: "TypeScript, typed props, interfaces, and animation libraries.",
     image: "/projects/dropbox.png",
     repo: GH,
+    live: "https://dropbox-clone-pearl.vercel.app",
   },
+
   {
     id: 7,
     stage: 3,
     name: "Personal Blog Application",
     short: "Full-stack",
-    summary: "From building interfaces to engineering a complete application.",
+    summary:
+      "Moving from building interfaces to engineering complete applications.",
     stack: [
       "React",
       "TypeScript",
@@ -119,27 +120,29 @@ export const projects: Project[] = [
       "Tailwind CSS",
     ],
     detail:
-      "A monolithic repository with a user-facing frontend, a backend REST API, and an admin frontend. I built Express CRUD endpoints, connected PostgreSQL through Prisma, organized reusable backend utilities, and validated incoming data with Zod. TanStack Query manages server state, caching, loading, and error states. Authentication was implemented with JWT; session-based authentication was studied for comparison, not implemented.",
+      "A full-stack blogging platform structured around a public-facing application, an administrative interface, and an Express REST API. The backend provides CRUD endpoints, connects to PostgreSQL through Prisma, and validates incoming data with Zod. TanStack Query handles server state, caching, and request states, while JWT provides authentication. Session-based authentication was explored for comparison but not implemented.",
     learned:
-      "Connecting UI, server, validation, database, and authentication taught me to think across application boundaries and separate responsibilities.",
+      "API design, database integration, validation, authentication, and application architecture.",
     feature:
-      "My full-stack turning point: a reader frontend, admin interface, and REST API connected through a shared database and JWT authentication.",
+      "A complete application connecting a reader experience, administrative interface, REST API, and shared database through a unified architecture.",
     image: "/projects/blog.png",
     repo: GH,
+    live: "https://personal-blog-user-frontend.vercel.app/",
   },
   {
     id: 8,
     stage: 4,
     name: "Next.js Dashboard",
     short: "Next.js",
-    summary: "Understanding what happens before the browser takes over.",
+    summary:
+      "Understanding the application lifecycle beyond client-side rendering.",
     stack: ["Next.js", "React", "Tailwind CSS"],
     detail:
-      "A dashboard project for learning Next.js: server-side rendering, file-based routing, route handlers, streaming, hydration, and the relationship between server and client components.",
+      "A dashboard application built to explore Next.js and its rendering architecture. It applies file-based routing, route handlers, server and client components, server-side rendering, streaming, and hydration to understand how the framework handles application rendering across the server and browser.",
     learned:
-      "Server rendering expanded my understanding of initial page loads and SEO beyond traditional client-side React applications.",
+      "Server and client components, SSR, routing, streaming, and hydration.",
     feature:
-      "Exploring a different rendering model through a dashboard: server and client components, streaming, routing, and hydration.",
+      "Exploring how modern web applications distribute rendering and application logic between the server and the browser.",
     image: "/projects/next-dashboard.png",
     repo: GH,
   },
@@ -148,14 +151,14 @@ export const projects: Project[] = [
     stage: 4,
     name: "Architect Portfolio",
     short: "Next.js",
-    summary: "Translating someone else's vision into a real website.",
-    stack: ["Next.js", "Frontend development"],
+    summary: "Turning a real person's vision into a finished web experience.",
+    stack: ["Next.js", "React", "Frontend development"],
     detail:
-      "A portfolio website built for my brother, an architect. This was an opportunity to understand another person's requirements and translate them into a professional web experience.",
+      "A portfolio website built for my brother, an architect. The project involved translating his professional identity and presentation needs into a structured website, bringing together layout, content, and frontend implementation.",
     learned:
-      "Applying Next.js, structuring reusable frontend components, and designing around a real person's work brought a practical perspective to my learning.",
+      "Requirement interpretation, component structure, and designing around a real client's needs.",
     feature:
-      "A portfolio for my brother, an architect. A real-world exercise in understanding requirements and building a thoughtful presentation.",
+      "A professional portfolio built for an architect, translating a real-world brief into a digital presentation of his work.",
     image: "/projects/architect.png",
     repo: GH,
     live: "https://architect-potfolio-alpha.vercel.app",
@@ -165,16 +168,17 @@ export const projects: Project[] = [
     stage: 5,
     name: "Custom NMS Prototype",
     short: "Next.js / Telecom",
-    summary: "Where software engineering meets my telecommunications roots.",
+    summary:
+      "Bringing my telecommunications background into software engineering.",
     stack: ["Next.js", "GPON domain knowledge", "Dashboard interfaces"],
     detail:
-      "A custom Network Management System prototype intended to make GPON infrastructure monitoring, customer status tracking, and fault identification easier through a centralized dashboard. It explores how network-related information can be presented for operational visibility. This is a prototype, not a production-deployed NMS; no live network integrations are claimed.",
+      "A custom Network Management System prototype exploring how GPON infrastructure and customer status information can be presented through a centralized dashboard. Informed by my exposure to network operations, the concept focuses on improving operational visibility, tracking customer status, and making fault identification easier. This remains a prototype; live network integration and production deployment are not claimed.",
     learned:
-      "Applying telecommunications domain knowledge to data-driven interfaces helped me connect operational needs with practical software design.",
+      "GPON operations, domain-driven problem solving, and data-driven interface design.",
     feature:
-      "An exploration of centralized GPON monitoring interfaces, connecting my experience in network operations with software engineering.",
+      "A software engineering project rooted in telecommunications, exploring more accessible ways to monitor GPON infrastructure and customer connectivity.",
     image: "/projects/nms.png",
-    repo: GH,
+    liveNote: "Live link unavailable",
   },
 ];
 

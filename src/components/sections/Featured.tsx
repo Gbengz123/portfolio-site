@@ -10,9 +10,10 @@ export function Featured() {
     <section id="featured" className="chapter chapter--rule">
       <div className="chapter__head">
         <span className="kicker">Chapter 03 / Featured work</span>
-        <h2 className="chapter__title">The four that mattered most.</h2>
+        <h2 className="chapter__title">Four projects that moved me forward.</h2>
         <p className="chapter__lede">
-          Larger builds, shown in full. Everything else is in the journey above.
+          More substantial builds that brought together the skills, concepts,
+          and experience developed along the way.
         </p>
       </div>
 
@@ -71,7 +72,7 @@ export function Featured() {
                     </a>
                   ) : (
                     <span className="btn btn--ghost" aria-disabled="true">
-                      Live link coming
+                      {p.liveNote ?? "Live link coming"}
                     </span>
                   )}
                 </div>

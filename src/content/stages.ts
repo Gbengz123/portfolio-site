@@ -5,15 +5,15 @@ export const stages: Stage[] = [
     id: 1,
     title: "Understanding the web",
     description:
-      "Learning the building blocks. Making things work, one element at a time.",
+      "Learning the fundamentals of the web, from structuring content to bringing pages to life with code.",
     tag: "HTML → CSS → JavaScript",
-    short: "Markup",
+    short: "Foundations",
   },
   {
     id: 2,
     title: "Thinking in components",
     description:
-      "From direct DOM updates to reusable interfaces and predictable state.",
+      "Moving beyond direct DOM manipulation to building reusable interfaces with structured, predictable state.",
     tag: "React → TypeScript",
     short: "Components",
   },
@@ -21,15 +21,15 @@ export const stages: Stage[] = [
     id: 3,
     title: "Connecting the full stack",
     description:
-      "Building beyond the interface. Bringing data, APIs, and authentication together.",
+      "Extending beyond the interface to work with APIs, databases, authentication, and the flow of data between systems.",
     tag: "Frontend ↔ Backend",
     short: "Full stack",
   },
   {
     id: 4,
-    title: "Beyond the browser",
+    title: "Building beyond the client",
     description:
-      "Exploring server rendering, then putting a modern framework to practical use.",
+      "Exploring server-side rendering, routing, and the capabilities of a modern full-stack framework through practical applications.",
     tag: "Next.js",
     short: "Next.js",
   },
@@ -37,8 +37,8 @@ export const stages: Stage[] = [
     id: 5,
     title: "Engineering with purpose",
     description:
-      "Bringing my telecommunications background into the software I build.",
+      "Bringing software engineering and telecommunications together to solve problems beyond the screen.",
     tag: "Software × Telecom",
-    short: "System",
+    short: "Systems",
   },
 ];

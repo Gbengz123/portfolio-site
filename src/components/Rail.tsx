@@ -169,7 +169,7 @@ export function Rail() {
         {stages.map((s, i) => (
           <li key={s.id}>
             <a
-              href={`#${s.id}`}
+              href={s.id <= 2 ? `#stage-${s.id}` : "#featured"}
               className="rail__link"
               style={{ top: `${(NODE_Y[i] / 600) * 100}%` }}
               aria-current={i + 1 === stage ? "true" : undefined}
@@ -206,11 +206,11 @@ export function MobileRail() {
         {stages.map((s, i) => (
           <li key={s.id}>
             <a
-              href={`#${s.id}`}
+              href={s.id <= 2 ? `#stage-${s.id}` : "#featured"}
               className="trail__link mono"
               aria-current={i + 1 === stage ? "true" : undefined}
             >
-              {s.index}
+              {s.id}
             </a>
           </li>
         ))}

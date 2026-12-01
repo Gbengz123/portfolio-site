@@ -21,4 +21,5 @@ export type Project = {
   image?: string;
   repo?: string;
   live?: string;
+  liveNote?: string;
 };
