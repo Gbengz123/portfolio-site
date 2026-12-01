@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "./site.css";
+@import "./styles/journey.css";
+
+:root {
+  --sc-canvas: #0b0f0e;
+  --sc-surface: #121817;
+  --sc-ink: #ece9e2;
+  --sc-ink-soft: #9aa39d;
+  --sc-accent: #f0a24b;
+  --sc-accent-ink: #100b06;
+  --sc-steel: #6f8f88;
+  --sc-font-display: "Archivo", "Helvetica Neue", system-ui, sans-serif;
+  --sc-font-text: "Instrument Sans", "Archivo", system-ui, sans-serif;
+  --sc-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --sc-shadow-color: 165 30% 3%;
+}

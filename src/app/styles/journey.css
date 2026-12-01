@@ -1,0 +1,39 @@
+.stage__head {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 54rem;
+}
+
+.advance__mark {
+  color: var(--sc-accent);
+  font-family: var(--font-plex-mono), var(--sc-font-mono);
+  font-size: 0.78rem;
+}
+
+.advance__text {
+  color: var(--sc-ink);
+  margin: 0;
+}
+
+.stage__title {
+  font-size: var(--sc-t-2xl);
+  line-height: 1;
+  letter-spacing: var(--sc-track-snug);
+  font-weight: 500;
+  margin: 0;
+}
+
+.stage__summary {
+  color: var(--sc-ink-soft);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.stage__advance {
+  display: flex;
+  gap: 0.7rem;
+  align-items: baseline;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--sc-hairline);
+  max-width: 54rem;
+}
