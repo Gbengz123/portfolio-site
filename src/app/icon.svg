@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Daniel Olugbenga monogram">
+  <!-- Ground -->
+  <rect width="32" height="32" rx="6" fill="#08090b"/>
+
+  <!-- Geometric D monogram (solid white, counter cut out) -->
+  <path
+    fill="#ffffff"
+    fill-rule="evenodd"
+    d="M8 7H16A9 9 0 0 1 16 25H8Z M13.5 11H16A5 5 0 0 1 16 21H13.5Z"
+  />
+
+  <!-- Signal radiating from the counter: restrained neon-lime arcs -->
+  <g stroke="#d8ff3e" stroke-linecap="round" fill="none">
+    <path d="M16.9 14.3A2.4 2.4 0 0 1 16.9 17.7" stroke-width="1.4"/>
+    <path d="M18.3 12.9A4.4 4.4 0 0 1 18.3 19.1" stroke-width="1.2" opacity="0.75"/>
+  </g>
+  <circle cx="15.2" cy="16" r="1.1" fill="#d8ff3e"/>
+</svg>
